@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nick’s Christmas List</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#0e0e10; color:#f2f2f4; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:1060px; margin:0 auto; padding:40px 20px 64px; }
+  header { text-align:center; padding:24px 0 8px; }
+  header h1 { font-size:40px; font-weight:800; letter-spacing:-0.5px; }
+  header h1 .tree { color:#e5484d; }
+  header p.sub { color:#b9b9c0; margin-top:10px; font-size:16px; line-height:1.5; }
+  .sizes { display:inline-block; margin-top:16px; padding:8px 16px; border:1px solid #2c2c31; border-radius:999px; color:#d8d8de; font-size:14px; background:#17171a; }
+  .brands { margin:34px 0 6px; text-align:center; line-height:2.1; }
+  .brands span { display:inline-block; margin:3px 4px; padding:5px 13px; border-radius:999px; background:#1b1b1f; border:1px solid #2c2c31; font-size:13.5px; color:#e8e8ec; white-space:nowrap; }
+  h2 { font-size:22px; font-weight:700; margin:42px 0 4px; }
+  h2 + p.note { color:#9a9aa3; font-size:14px; margin-bottom:16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:16px; }
+  .card { background:#17171a; border:1px solid #26262b; border-radius:16px; overflow:hidden; display:flex; flex-direction:column; }
+  .card .imgbox { background:#fff; aspect-ratio:1/1; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+  .card img { width:100%; height:100%; object-fit:cover; display:block; }
+  .card .body { padding:14px 16px 16px; display:flex; flex-direction:column; gap:6px; flex:1; }
+  .brand { font-size:11.5px; letter-spacing:1.4px; text-transform:uppercase; color:#9a9aa3; font-weight:700; }
+  .name { font-size:16px; font-weight:650; line-height:1.35; }
+  .why { font-size:13.5px; color:#b9b9c0; line-height:1.45; flex:1; }
+  .row { display:flex; align-items:center; justify-content:space-between; margin-top:8px; }
+  .price { font-size:17px; font-weight:750; }
+  .price s { color:#8a8a93; font-weight:500; font-size:13.5px; margin-right:6px; }
+  a.buy { background:#f2f2f4; color:#111; text-decoration:none; font-size:13.5px; font-weight:700; padding:8px 14px; border-radius:999px; }
+  a.buy:hover { background:#fff; }
+  .tag { display:inline-block; font-size:11px; font-weight:700; color:#ffb224; border:1px solid #4d3a08; background:#2a2003; padding:2px 8px; border-radius:999px; margin-left:8px; vertical-align:2px; }
+  footer { margin-top:52px; text-align:center; color:#77777f; font-size:13px; line-height:1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Nick’s Christmas List <span class="tree">🎄</span></h1>
+    <p class="sub">Accessories for the stuff I already have. Every item below is a real product with a link that goes straight to it.<br>Tap a card, pick the size shown, done.</p>
+    <div class="sizes">My sizes: belt 85 cm (waist 29–30) · shoes US 10 · tops M (S if oversized)</div>
+  </header>
+
+  <div class="brands">
+    <span>Louis Vuitton</span><span>Gucci</span><span>Ferragamo</span><span>Chrome Hearts</span><span>Creed</span><span>Nishane</span><span>Parfums de Marly</span><span>PITAKA</span><span>Anker</span><span>Scosche</span><span>Twelve South</span><span>Aer</span><span>Jomashop for fragrance deals</span>
+  </div>
+
+  <h2>For the iPhone Duo</h2>
+  <p class="note">MagSafe kit for the new foldable. The grip and mount work together, nothing has to come off the phone.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="imgbox"><img src="img/pitaka-grip.jpg" alt="PITAKA MagEZ Grip 3"></div>
+      <div class="body">
+        <div class="brand">PITAKA</div>
+        <div class="name">MagEZ Grip 3, Grey Twill</div>
+        <div class="why">Snap-on MagSafe ring grip that rotates 360°. Flat enough to stay on all day.</div>
+        <div class="row"><div class="price">$22</div><a class="buy" href="https://ayoubcomputers.com/pitaka-magez-grip-3-grey-twill-mgb2402/" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="img/scosche.jpg" alt="Scosche MagicMount MS 5-in-1"></div>
+      <div class="body">
+        <div class="brand">Scosche</div>
+        <div class="name">MagicMount MS 5-in-1 Car Mount</div>
+        <div class="why">The car mount that works over a PopSocket grip, no cradle, no taking the grip off. Dash, vent or display mounting.</div>
+        <div class="row"><div class="price">$24.99</div><a class="buy" href="https://scosche.com/products/sms1odvr-1-magsafe-compatible-5in1-magnetic-phone-mount-for-dash-vent-display" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="img/anker.jpg" alt="Anker MagGo Power Bank"></div>
+      <div class="body">
+        <div class="brand">Anker</div>
+        <div class="name">MagGo Power Bank 5K, Slim, Black</div>
+        <div class="why">Slim magnetic battery that snaps to the back of the phone. Travel and long days out.</div>
+        <div class="row"><div class="price">$54.99</div><a class="buy" href="https://www.dell.com/en-us/shop/portable-charging-devices/apd/ad584736/pc-accessories" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="img/wallet.jpg" alt="Anson Calder MagSafe Card Wallet"></div>
+      <div class="body">
+        <div class="brand">Anson Calder</div>
+        <div class="name">MagSafe Card Wallet, French Calfskin Black</div>
+        <div class="why">Full-grain leather wallet that snaps onto the phone, holds up to 4 cards, shielded so cards stay safe.</div>
+        <div class="row"><div class="price">$80</div><a class="buy" href="https://ansoncalder.com/products/mag-safe-card-wallet" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="img/hirise.jpg" alt="Twelve South HiRise 3 Deluxe"></div>
+      <div class="body">
+        <div class="brand">Twelve South</div>
+        <div class="name">HiRise 3 Deluxe MagSafe Stand</div>
+        <div class="why">One stand charges the phone, watch and AirPods at the desk or nightstand. Official 15W MagSafe.</div>
+        <div class="row"><div class="price">$99.99</div><a class="buy" href="https://www.twelvesouth.com/products/hirise-3-deluxe" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Belts</h2>
+  <p class="note">Size 85 cm on the LV and the Gucci. The Ferragamo is adjustable, it gets cut to fit.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="imgbox"><img src="img/lv.jpg" alt="Louis Vuitton LV Initiales belt"></div>
+      <div class="body">
+        <div class="brand">Louis Vuitton</div>
+        <div class="name">LV Initiales 40mm Belt, Matte Black, Monogram Eclipse</div>
+        <div class="why">The black-on-black one. Matte LV buckle, Monogram Eclipse canvas. Order size 85.</div>
+        <div class="row"><div class="price">$535</div><a class="buy" href="https://us.louisvuitton.com/eng-us/products/lv-initiales-40mm-matte-black-belt-monogram-eclipse-nvprod6330012v/M4482S" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="img/gucci.jpg" alt="Gucci Double G belt"></div>
+      <div class="body">
+        <div class="brand">Gucci</div>
+        <div class="name">Reversible Leather Belt with Double G Buckle, Black/Brown</div>
+        <div class="why">Two belts in one, black one side, brown the other. Order size 85.</div>
+        <div class="row"><div class="price">$620</div><a class="buy" href="https://www.gucci.com/us/en/pr/men/accessories-for-men/belts-for-men/reversible-belts-for-men/reversible-leather-belt-with-double-g-buckle-p-627055CAO2T1062" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="img/ferragamo.jpg" alt="Ferragamo Gancini belt"></div>
+      <div class="body">
+        <div class="brand">Ferragamo</div>
+        <div class="name">Reversible and Adjustable Gancini Belt, Black/Brown</div>
+        <div class="why">Silver Gancini buckle, reversible, and adjustable so the fit is exact.</div>
+        <div class="row"><div class="price">$595</div><a class="buy" href="https://www.ferragamo.com/shop/us/en/men/belts-man/double-gancini-belts/double-adjus-686671" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Fragrance</h2>
+  <p class="note">Full-size bottles only. The Hacivat deal at Jomashop is the one to jump on first, it is well under its usual price.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="imgbox"><img src="img/hacivat.jpg" alt="Nishane Hacivat"></div>
+      <div class="body">
+        <div class="brand">Nishane</div>
+        <div class="name">Hacivat Extrait de Parfum, 100ml <span class="tag">DEAL</span></div>
+        <div class="why">Fresh pineapple and woods, lasts all day. $199.99 at Jomashop against a $370 retail.</div>
+        <div class="row"><div class="price"><s>$370</s>$199.99</div><a class="buy" href="https://www.jomashop.com/nishane-hacivat-3-4-oz-edp-spray-8681008055180.html" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="img/aventus.jpg" alt="Creed Aventus"></div>
+      <div class="body">
+        <div class="brand">Creed</div>
+        <div class="name">Aventus, 100ml</div>
+        <div class="why">The flagship. Pineapple, birch and musk, the most complimented scent I know.</div>
+        <div class="row"><div class="price">$510</div><a class="buy" href="https://thewebster.com/products/578449-1110042-aventus-na" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="img/layton.jpg" alt="Parfums de Marly Layton"></div>
+      <div class="body">
+        <div class="brand">Parfums de Marly</div>
+        <div class="name">Layton Exclusif, 125ml</div>
+        <div class="why">Warm apple, vanilla and woods. The night-out one.</div>
+        <div class="row"><div class="price">$337.81</div><a class="buy" href="https://www.walmart.com/ip/806116241" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Gold &amp; Gym</h2>
+  <p class="note">Real gold and natural diamonds on the studs, use the code at checkout. The duffel is the everyday gym carry.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="imgbox"><img src="img/amour.jpg" alt="AMOUR diamond stud earrings"></div>
+      <div class="body">
+        <div class="brand">Amour · Jomashop</div>
+        <div class="name">Diamond Stud Earrings, 1/4 ct, 14K Yellow Gold <span class="tag">CODE: GEMS30</span></div>
+        <div class="why">Natural diamonds, martini setting, solid 14K gold. $157.99 with code GEMS30 against a $540 retail.</div>
+        <div class="row"><div class="price"><s>$540</s>$157.99</div><a class="buy" href="https://www.jomashop.com/amour-jms006034.html" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="imgbox"><img src="img/aer.jpg" alt="Aer Gym Duffel 3"></div>
+      <div class="body">
+        <div class="brand">Aer</div>
+        <div class="name">Gym Duffel 3, Black</div>
+        <div class="why">Ventilated shoe garage, clean minimalist build, separate wet/dry storage. Gym five days a week, this earns it.</div>
+        <div class="row"><div class="price">$169</div><a class="buy" href="https://aersf.com/products/gym-duffel-3" target="_blank" rel="noopener">View</a></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Prices checked December 8, 2026 and can move. Chrome Hearts eyewear or jewelry is always a yes too, it just moves through resale, so ask me first on that one.<br>Merry Christmas 🎄
+  </footer>
+</div>
+</body>
+</html>
