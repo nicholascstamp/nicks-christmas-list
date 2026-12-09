@@ -106,6 +106,33 @@
      "img": "",
      "note": "My top pick for a case once it comes out. A thin metal bumper, about as low profile as my current case. Not on sale yet, so sign up on Arc’s page to get told when it drops.",
      "check": false
+    },
+    {
+     "brand": "Apple",
+     "name": "MagSafe Charger (1 m)",
+     "price": "$39.00",
+     "url": "https://www.apple.com/shop/product/mgd74ll/a/magsafe-charger-1-m",
+     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MGD74?wid=1144&hei=1144&fmt=jpeg&qlt=90&.v=NTJadGxVMTVIZzE3TUFTdkZDTWhCd2tuVHYzMERCZURia3c5SzJFOTlPZ3hwd2F1dWM5TE1maUVxSVV1anZjQXdYczhRdkV0elVtZUJkWHRSQU9iaHc",
+     "note": "Apple’s own MagSafe puck, listed for the iPhone Duo. Up to 25W with Apple’s 30W USB-C adapter, which is sold separately.",
+     "check": false
+    },
+    {
+     "brand": "Apple",
+     "name": "MagSafe Charger (2 m)",
+     "price": "$49.00",
+     "url": "https://www.apple.com/shop/product/mgdm4ll/a/magsafe-charger-2-m",
+     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MGDM4?wid=1144&hei=1144&fmt=jpeg&qlt=90&.v=L3YxdXEvY0RBQ2p0ZS8xVEFja3Fkd2tuVHYzMERCZURia3c5SzJFOTlPZ3hwd2F1dWM5TE1maUVxSVV1anZjQWxvZ0FJMTk1ZlhKOHhUeHpuM3B3NVE",
+     "note": "Same Apple charger with a longer cable, good for the nightstand or the couch.",
+     "check": false
+    },
+    {
+     "brand": "Belkin (sold by Apple)",
+     "name": "BoostCharge Slim Magnetic Power Bank 5K with Stand, Black",
+     "price": "$49.95",
+     "url": "https://www.apple.com/shop/product/hsnw2zm/a/belkin-boostcharge-slim-magnetic-power-bank-5k-with-stand",
+     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSNW2?wid=1144&hei=1144&fmt=jpeg&qlt=90&.v=YmVydTdrd0Q4MlJkbXVwa0o2S0lId2tuVHYzMERCZURia3c5SzJFOTlPalhRN0tCbXJwUHFlUUk2SThxazJoRWltR2lUR0pQTVE5c0xrelo4WWo3ZHc",
+     "note": "The power bank Apple’s own store lists for the iPhone Duo, with a fold-out stand. Apple’s MagSafe Battery only fits the iPhone Air, so this is the pick.",
+     "check": false
     }
    ]
   },
