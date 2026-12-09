@@ -6,7 +6,7 @@
   {
    "id": "duo",
    "title": "iPhone Duo",
-   "blurb": "Everything here is MagSafe, so it snaps onto the Duo’s case. Black or matte black is always the pick.",
+   "blurb": "Everything here is MagSafe, so it snaps onto the Duo’s case. Black or matte black is always the pick. For cases, only something as thin as my PITAKA or thinner.",
    "items": [
     {
      "brand": "PITAKA",
@@ -81,15 +81,6 @@
      "check": false
     },
     {
-     "brand": "dbrand",
-     "name": "iPhone Duo Grip Case (MagSafe + Camera Control), Triple Black",
-     "price": "$59.90",
-     "url": "https://dbrand.com/shop/grip/iphone-duo-cases",
-     "img": "",
-     "note": "dbrand’s Duo case in all black. It would replace the case I have now.",
-     "check": false
-    },
-    {
      "brand": "Anson Calder",
      "name": "MagSafe Card Wallet, French Calfskin Black",
      "price": "$80",
@@ -105,6 +96,15 @@
      "url": "https://www.twelvesouth.com/products/hirise-3-deluxe",
      "img": "img/hirise.jpg",
      "note": "Charges the phone, watch and AirPods together. Official 15W MagSafe.",
+     "check": false
+    },
+    {
+     "brand": "Arc",
+     "name": "Arc Pulse for iPhone Duo",
+     "price": "Coming soon",
+     "url": "https://arc.cc/pages/arc-pulse-for-iphone-duo",
+     "img": "",
+     "note": "My top pick for a case once it comes out. A thin metal bumper, about as low profile as my current case. Not on sale yet, so sign up on Arc’s page to get told when it drops.",
      "check": false
     }
    ]
@@ -349,7 +349,7 @@
      "name": "PRO X SUPERLIGHT 2 Wireless Gaming Mouse, Black",
      "price": "$129.99",
      "url": "https://www.logitechg.com/en-us/products/gaming-mice/pro-x2-superlight-wireless-mouse.910-006628",
-     "img": "",
+     "img": "https://resource.logitechg.com/d_transparent.gif/content/dam/gaming/en/products/pro-x-superlight-2-dex/gallery/pro-x-superlight-2-dex-black-gallery-1.png",
      "note": "Ultralight wireless gaming mouse for the PC build.",
      "check": false
     },
@@ -534,7 +534,7 @@
   {
    "id": "sonos",
    "title": "Sonos",
-   "blurb": "I don’t own any Sonos yet, so any of these starts it. All but the Ace headphones work with AirPlay from my phone.",
+   "blurb": "I don’t own any Sonos yet, so any of these starts it. They all work with AirPlay from my phone.",
    "items": [
     {
      "brand": "Sonos",
@@ -561,15 +561,6 @@
      "url": "https://www.sonos.com/en-us/shop/roam-2",
      "img": "https://media.sonos.com/images/znqtjj88/production/110a711ffb1d9ec82743734ef7477a7d400c8d11-2400x2400.png",
      "note": "Small waterproof speaker for outside or the gym.",
-     "check": false
-    },
-    {
-     "brand": "Sonos",
-     "name": "Sonos Ace wireless noise-cancelling headphones",
-     "price": "$349.00",
-     "url": "https://www.sonos.com/en-us/shop/sonos-ace",
-     "img": "https://media.sonos.com/images/znqtjj88/production/6d1891b5f7a2236498c20a2fe895506dc0ba6ab9-2500x2500.png",
-     "note": "Noise-cancelling headphones. These use Bluetooth, not AirPlay.",
      "check": false
     },
     {
@@ -620,7 +611,7 @@
      "name": "Manchester City Away Varsity Beanie (Black)",
      "price": "$25.00",
      "url": "https://shop.mancity.com/us/en/manchester-city-away-varsity-beanie/701223679-black.html",
-     "img": "",
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dwaf5d0b11/images/large/701223679001_pp_01_mcfc.png?sw=1600&sh=1600&sm=fit",
      "note": "Black beanie that goes with everything.",
      "check": false
     },
@@ -647,7 +638,7 @@
      "name": "Manchester City Training All Weather Jacket 2025/26 (Blue)",
      "price": "$42.50",
      "url": "https://shop.mancity.com/us/en/manchester-city-training-all-weather-jacket-2025-26/701237202-blue.html",
-     "img": "",
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dwd1611f1d/images/large/701237202002_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
      "note": "The team’s own training jacket. Good for cold Sunday mornings at 7v7. Size M.",
      "check": false
     },
@@ -665,7 +656,7 @@
      "name": "Manchester City FtblNrgy+ Retro Jersey (Burgundy)",
      "price": "$52.50",
      "url": "https://shop.mancity.com/us/en/manchester-city-ftblnrgy%2B-retro-jersey/701235079-burgundy.html",
-     "img": "",
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw39a21782/images/large/701235079001_pp_01_MCFC.png?sw=800&sh=800&sm=fit",
      "note": "Retro-style Puma jersey in burgundy. Size M.",
      "check": false
     },
@@ -683,7 +674,7 @@
      "name": "Manchester City PUMATECH Woven Jacket 2025/26 (Blue)",
      "price": "$60.00",
      "url": "https://shop.mancity.com/us/en/manchester-city-pumatech-woven-jacket-2025-26/701237562-blue.html",
-     "img": "",
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw0e36f150/images/large/701237562002_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
      "note": "Lightweight everyday club jacket. Size M.",
      "check": false
     },
@@ -692,7 +683,7 @@
      "name": "Manchester City Third Jersey 2025/26 (Blue)",
      "price": "$100.00",
      "url": "https://shop.mancity.com/us/en/manchester-city-third-jersey-2025-26/701237142-blue.html",
-     "img": "",
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw5bad4fb4/images/large/701237142AB001_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
      "note": "This season’s third kit. Size M.",
      "check": false
     },
@@ -701,7 +692,7 @@
      "name": "Manchester City Away Jersey 2025/26 With HAALAND 9 Printing (Black)",
      "price": "$120.50",
      "url": "https://shop.mancity.com/us/en/manchester-city-away-jersey-2025-26-with-haaland-9-printing/701237135BW001804.html",
-     "img": "",
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw529dcd90/images/large/701237135BS001_pp_01_mcfc.png?sw=1600&sh=1600&sm=fit",
      "note": "The all-black away kit with Haaland 9 on the back. Size M.",
      "check": false
     },
@@ -710,7 +701,7 @@
      "name": "Manchester City Marmoush Framed Signed Home Shirt 2025/26 (Blue)",
      "price": "$600.00",
      "url": "https://shop.mancity.com/us/en/manchester-city-marmoush-framed-signed-home-shirt-2025-26/701242650-blue.html",
-     "img": "",
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw391037f4/images/large/701242650001_pp_01_mcfc.png?sw=1600&sh=1600&sm=fit",
      "note": "Signed and framed current home shirt from the club store. The big one for the wall.",
      "check": false
     }
@@ -753,7 +744,7 @@
      "name": "Nike Brasilia 9.5 Training Duffel Bag, Medium 60L (Black/Black/White)",
      "price": "$47.00",
      "url": "https://www.nike.com/t/brasilia-95-training-duffel-bag-medium-60l-m2FlMm/DH7710-010",
-     "img": "",
+     "img": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/18e2f0d5-168c-4b2d-82b6-adce6d110701/NK+BRSLA+M+DUFF+-+9.5+(60L).png",
      "note": "Gym bag with a separate shoe spot.",
      "check": false
     },
@@ -986,7 +977,7 @@
      "name": "Superbusy Card Holder, Black (Arena lambskin)",
      "price": "$305.00",
      "url": "https://www.balenciaga.com/en-us/superbusy-card-holder-black-8018342AA9Z1000.html",
-     "img": "https://balenciaga.dam.kering.com/m/54390f798da099d8/Medium-8018342AA9Z1000_F.jpg?v=2",
+     "img": "",
      "note": "Black textured-leather card holder.",
      "check": false
     },
@@ -1013,7 +1004,7 @@
      "name": "Balenciaga Flames Logo Cap, Faded Black (size M; S/M/L offered)",
      "price": "$575.00",
      "url": "https://www.balenciaga.com/en-us/balenciaga-flames-logo-cap-faded-black-A00FI84E1B31004.html",
-     "img": "https://balenciaga.dam.kering.com/asset/98921934-897e-4ee8-853e-9254c8d3a6b8/Medium/A00FI84E1B31004_F.jpg?v=1",
+     "img": "",
      "note": "Black Balenciaga cap. Size M.",
      "check": false
     },
@@ -1022,7 +1013,7 @@
      "name": "Shopper Phone Magnet Card Holder With Stand, Black",
      "price": "$625.00",
      "url": "https://www.balenciaga.com/en-us/shopper-phone-magnet-card-holder-with-stand-black-A00BO32ACWR1084.html",
-     "img": "https://balenciaga.dam.kering.com/asset/918986b0-1ca3-4d9f-8e03-45becdae4974/Medium/A00BO32ACWR1084_F.jpg?v=4",
+     "img": "",
      "note": "Magnetic card holder and stand for the back of the phone.",
      "check": false
     }
@@ -1077,15 +1068,6 @@
    "blurb": "Gym five days a week, 7v7 on Sundays.",
    "items": [
     {
-     "brand": "Shokz",
-     "name": "OpenRun Pro 2 open-ear sports headphones, Black",
-     "price": "Check site",
-     "url": "https://www.bestbuy.com/product/shokz-openrun-pro-2-bone-conduction-sports-headphones-black/J3GW298S85",
-     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/2cf21005-2878-4524-b1c8-78d06501cffb.jpg",
-     "note": "Open-ear headphones that stay put while lifting. Shokz lists $179.95 but showed sold out, so this link is Best Buy.",
-     "check": true
-    },
-    {
      "brand": "Aer",
      "name": "Gym Duffel 3, Black",
      "price": "$169",
@@ -1108,7 +1090,7 @@
      "name": "Oura Ring 4, Stealth finish",
      "price": "$349.00",
      "url": "https://ouraring.com/store/rings/oura-ring-4/stealth",
-     "img": "",
+     "img": "https://ourahealth.imgix.net/hardware-pdp/hero-carousel/or4-stealth-angle-view.png?ixlib=js-3.8.0&auto=format&fit=max&fm=png&q=70&w=1080&s=74f3cfd8a3302b6652d498d7ca44da5f",
      "note": "Sleep and recovery tracking in the Stealth black finish. Needs Oura’s paid membership for everything.",
      "check": false
     }
@@ -1117,17 +1099,8 @@
   {
    "id": "tech",
    "title": "Tech gifts",
-   "blurb": "The fun gadget picks, tech YouTuber gift guide style.",
+   "blurb": "The fun gadget picks, tech YouTuber gift guide style. The only earbuds I want are ones I can sleep in.",
    "items": [
-    {
-     "brand": "Nothing",
-     "name": "CMF Buds 2a, Light Grey / Orange / Dark Grey",
-     "price": "$20.00",
-     "url": "https://us.nothing.tech/products/cmf-buds-2a?Colour=Light+Grey",
-     "img": "https://cdn.shopify.com/s/files/1/0579/8091/1768/files/CMFBuds2a-1352x1352-DarkGrey-2Back_af9f3462-8eff-4e8c-b952-5bc2b73b627b.png?v=1745662009",
-     "note": "Cheap noise-cancelling earbuds to keep in the gym bag.",
-     "check": false
-    },
     {
      "brand": "UGREEN",
      "name": "Nexode Pro 65W 3-Port Ultra-Slim GaN Charger, Black",
@@ -1144,15 +1117,6 @@
      "url": "https://www.anker.com/products/a1638-10k-45w-power-bank",
      "img": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A1638011_Richimage_TD01_US.png?v=1775967504",
      "note": "Pocket power bank with its own built-in cable.",
-     "check": false
-    },
-    {
-     "brand": "Nothing",
-     "name": "Ear (a) wireless earbuds, White / Black / Yellow",
-     "price": "$79.00",
-     "url": "https://us.nothing.tech/products/ear-a",
-     "img": "https://cdn.shopify.com/s/files/1/0579/8091/1768/files/BA_360_CLEFFA_010.1001.png?v=1713169015",
-     "note": "The see-through Nothing earbuds.",
      "check": false
     },
     {
@@ -1180,6 +1144,24 @@
      "url": "https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-matte-black-clear-gen-2/",
      "img": "",
      "note": "Camera, music and AI in normal-looking glasses. Matte black.",
+     "check": false
+    },
+    {
+     "brand": "soundcore",
+     "name": "Sleep A30 noise-cancelling sleep earbuds (Moonlit White or Mist Green)",
+     "price": "$169.99",
+     "url": "https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping",
+     "img": "https://cdn.shopify.com/s/files/1/0515/5553/2976/files/best-soundcore-sleep-A30-white-earbuds-for-side-sleeper_3840x.png?v=1756451154",
+     "note": "Made to sleep in, with real noise cancelling and a low profile that works when I lie on my side. Up to 10 hours. Holiday price on soundcore’s site through December 21 (normally $199.99).",
+     "check": false
+    },
+    {
+     "brand": "Ozlo",
+     "name": "Sleepbuds 2",
+     "price": "$249",
+     "url": "https://ozlosleep.com/products/sleepbuds",
+     "img": "https://ozlosleep.com/cdn/shop/files/OzloSleepbudsUSA.png?v=1796135406&width=1000",
+     "note": "The smallest sleep earbuds out (1.6 g each) and up to 14 hours, so they last all night. They switch from music to soothing masking sound once I fall asleep. $249 on Ozlo’s site right now (normally $279).",
      "check": false
     }
    ]
@@ -1254,7 +1236,7 @@
      "brand": "MKBHD",
      "name": "Matte Black Everything Wristband",
      "price": "$3.00",
-     "url": "https://mkbhd.com/",
+     "url": "https://mkbhd.com/products/matte-black-everything-wristband",
      "img": "",
      "note": "Tiny MKBHD wristband, a stocking stuffer.",
      "check": false
